@@ -1,0 +1,473 @@
+HAI 1.4
+I HAS A Matrix ITZ A BUKKIT
+Matrix HAS A SRS "0,0" ITZ 8
+Matrix HAS A SRS "0,1" ITZ 2
+Matrix HAS A SRS "0,2" ITZ 22
+Matrix HAS A SRS "0,3" ITZ 97
+Matrix HAS A SRS "0,4" ITZ 38
+Matrix HAS A SRS "0,5" ITZ 15
+Matrix HAS A SRS "0,6" ITZ 0
+Matrix HAS A SRS "0,7" ITZ 40
+Matrix HAS A SRS "0,8" ITZ 0
+Matrix HAS A SRS "0,9" ITZ 75
+Matrix HAS A SRS "0,10" ITZ 4
+Matrix HAS A SRS "0,11" ITZ 5
+Matrix HAS A SRS "0,12" ITZ 7
+Matrix HAS A SRS "0,13" ITZ 78
+Matrix HAS A SRS "0,14" ITZ 52
+Matrix HAS A SRS "0,15" ITZ 12
+Matrix HAS A SRS "0,16" ITZ 50
+Matrix HAS A SRS "0,17" ITZ 77
+Matrix HAS A SRS "0,18" ITZ 91
+Matrix HAS A SRS "0,19" ITZ 8
+
+Matrix HAS A SRS "1,0" ITZ 49
+Matrix HAS A SRS "1,1" ITZ 49
+Matrix HAS A SRS "1,2" ITZ 99
+Matrix HAS A SRS "1,3" ITZ 40
+Matrix HAS A SRS "1,4" ITZ 17
+Matrix HAS A SRS "1,5" ITZ 81
+Matrix HAS A SRS "1,6" ITZ 18
+Matrix HAS A SRS "1,7" ITZ 57
+Matrix HAS A SRS "1,8" ITZ 60
+Matrix HAS A SRS "1,9" ITZ 87
+Matrix HAS A SRS "1,10" ITZ 17
+Matrix HAS A SRS "1,11" ITZ 40
+Matrix HAS A SRS "1,12" ITZ 98
+Matrix HAS A SRS "1,13" ITZ 43
+Matrix HAS A SRS "1,14" ITZ 69
+Matrix HAS A SRS "1,15" ITZ 48
+Matrix HAS A SRS "1,16" ITZ 4
+Matrix HAS A SRS "1,17" ITZ 56
+Matrix HAS A SRS "1,18" ITZ 62
+Matrix HAS A SRS "1,19" ITZ 0
+Matrix HAS A SRS "2,0" ITZ 81
+Matrix HAS A SRS "2,1" ITZ 49
+Matrix HAS A SRS "2,2" ITZ 31
+Matrix HAS A SRS "2,3" ITZ 73
+Matrix HAS A SRS "2,4" ITZ 55
+Matrix HAS A SRS "2,5" ITZ 79
+Matrix HAS A SRS "2,6" ITZ 14
+Matrix HAS A SRS "2,7" ITZ 29
+Matrix HAS A SRS "2,8" ITZ 93
+Matrix HAS A SRS "2,9" ITZ 71
+Matrix HAS A SRS "2,10" ITZ 40
+Matrix HAS A SRS "2,11" ITZ 67
+Matrix HAS A SRS "2,12" ITZ 53
+Matrix HAS A SRS "2,13" ITZ 88
+Matrix HAS A SRS "2,14" ITZ 30
+Matrix HAS A SRS "2,15" ITZ 3
+Matrix HAS A SRS "2,16" ITZ 49
+Matrix HAS A SRS "2,17" ITZ 13
+Matrix HAS A SRS "2,18" ITZ 36
+Matrix HAS A SRS "2,19" ITZ 65
+Matrix HAS A SRS "3,0" ITZ 52
+Matrix HAS A SRS "3,1" ITZ 70
+Matrix HAS A SRS "3,2" ITZ 95
+Matrix HAS A SRS "3,3" ITZ 23
+Matrix HAS A SRS "3,4" ITZ 4
+Matrix HAS A SRS "3,5" ITZ 60
+Matrix HAS A SRS "3,6" ITZ 11
+Matrix HAS A SRS "3,7" ITZ 42
+Matrix HAS A SRS "3,8" ITZ 69
+Matrix HAS A SRS "3,9" ITZ 24
+Matrix HAS A SRS "3,10" ITZ 68
+Matrix HAS A SRS "3,11" ITZ 56
+Matrix HAS A SRS "3,12" ITZ 1
+Matrix HAS A SRS "3,13" ITZ 32
+Matrix HAS A SRS "3,14" ITZ 56
+Matrix HAS A SRS "3,15" ITZ 71
+Matrix HAS A SRS "3,16" ITZ 37
+Matrix HAS A SRS "3,17" ITZ 2
+Matrix HAS A SRS "3,18" ITZ 36
+Matrix HAS A SRS "3,19" ITZ 91
+Matrix HAS A SRS "4,0" ITZ 22
+Matrix HAS A SRS "4,1" ITZ 31
+Matrix HAS A SRS "4,2" ITZ 16
+Matrix HAS A SRS "4,3" ITZ 71
+Matrix HAS A SRS "4,4" ITZ 51
+Matrix HAS A SRS "4,5" ITZ 67
+Matrix HAS A SRS "4,6" ITZ 63
+Matrix HAS A SRS "4,7" ITZ 89
+Matrix HAS A SRS "4,8" ITZ 41
+Matrix HAS A SRS "4,9" ITZ 92
+Matrix HAS A SRS "4,10" ITZ 36
+Matrix HAS A SRS "4,11" ITZ 54
+Matrix HAS A SRS "4,12" ITZ 22
+Matrix HAS A SRS "4,13" ITZ 40
+Matrix HAS A SRS "4,14" ITZ 40
+Matrix HAS A SRS "4,15" ITZ 28
+Matrix HAS A SRS "4,16" ITZ 66
+Matrix HAS A SRS "4,17" ITZ 33
+Matrix HAS A SRS "4,18" ITZ 13
+Matrix HAS A SRS "4,19" ITZ 80
+Matrix HAS A SRS "5,0" ITZ 24
+Matrix HAS A SRS "5,1" ITZ 47
+Matrix HAS A SRS "5,2" ITZ 32
+Matrix HAS A SRS "5,3" ITZ 60
+Matrix HAS A SRS "5,4" ITZ 99
+Matrix HAS A SRS "5,5" ITZ 3
+Matrix HAS A SRS "5,6" ITZ 45
+Matrix HAS A SRS "5,7" ITZ 2
+Matrix HAS A SRS "5,8" ITZ 44
+Matrix HAS A SRS "5,9" ITZ 75
+Matrix HAS A SRS "5,10" ITZ 33
+Matrix HAS A SRS "5,11" ITZ 53
+Matrix HAS A SRS "5,12" ITZ 78
+Matrix HAS A SRS "5,13" ITZ 36
+Matrix HAS A SRS "5,14" ITZ 84
+Matrix HAS A SRS "5,15" ITZ 20
+Matrix HAS A SRS "5,16" ITZ 35
+Matrix HAS A SRS "5,17" ITZ 17
+Matrix HAS A SRS "5,18" ITZ 12
+Matrix HAS A SRS "5,19" ITZ 50
+Matrix HAS A SRS "6,0" ITZ 32
+Matrix HAS A SRS "6,1" ITZ 98
+Matrix HAS A SRS "6,2" ITZ 81
+Matrix HAS A SRS "6,3" ITZ 28
+Matrix HAS A SRS "6,4" ITZ 64
+Matrix HAS A SRS "6,5" ITZ 23
+Matrix HAS A SRS "6,6" ITZ 67
+Matrix HAS A SRS "6,7" ITZ 10
+Matrix HAS A SRS "6,8" ITZ 26
+Matrix HAS A SRS "6,9" ITZ 38
+Matrix HAS A SRS "6,10" ITZ 40
+Matrix HAS A SRS "6,11" ITZ 67
+Matrix HAS A SRS "6,12" ITZ 59
+Matrix HAS A SRS "6,13" ITZ 54
+Matrix HAS A SRS "6,14" ITZ 70
+Matrix HAS A SRS "6,15" ITZ 66
+Matrix HAS A SRS "6,16" ITZ 18
+Matrix HAS A SRS "6,17" ITZ 38
+Matrix HAS A SRS "6,18" ITZ 64
+Matrix HAS A SRS "6,19" ITZ 70
+Matrix HAS A SRS "7,0" ITZ 67
+Matrix HAS A SRS "7,1" ITZ 26
+Matrix HAS A SRS "7,2" ITZ 20
+Matrix HAS A SRS "7,3" ITZ 68
+Matrix HAS A SRS "7,4" ITZ 2
+Matrix HAS A SRS "7,5" ITZ 62
+Matrix HAS A SRS "7,6" ITZ 12
+Matrix HAS A SRS "7,7" ITZ 20
+Matrix HAS A SRS "7,8" ITZ 95
+Matrix HAS A SRS "7,9" ITZ 63
+Matrix HAS A SRS "7,10" ITZ 94
+Matrix HAS A SRS "7,11" ITZ 39
+Matrix HAS A SRS "7,12" ITZ 63
+Matrix HAS A SRS "7,13" ITZ 8
+Matrix HAS A SRS "7,14" ITZ 40
+Matrix HAS A SRS "7,15" ITZ 91
+Matrix HAS A SRS "7,16" ITZ 66
+Matrix HAS A SRS "7,17" ITZ 49
+Matrix HAS A SRS "7,18" ITZ 94
+Matrix HAS A SRS "7,19" ITZ 21
+Matrix HAS A SRS "8,0" ITZ 24
+Matrix HAS A SRS "8,1" ITZ 55
+Matrix HAS A SRS "8,2" ITZ 58
+Matrix HAS A SRS "8,3" ITZ 5
+Matrix HAS A SRS "8,4" ITZ 66
+Matrix HAS A SRS "8,5" ITZ 73
+Matrix HAS A SRS "8,6" ITZ 99
+Matrix HAS A SRS "8,7" ITZ 26
+Matrix HAS A SRS "8,8" ITZ 97
+Matrix HAS A SRS "8,9" ITZ 17
+Matrix HAS A SRS "8,10" ITZ 78
+Matrix HAS A SRS "8,11" ITZ 78
+Matrix HAS A SRS "8,12" ITZ 96
+Matrix HAS A SRS "8,13" ITZ 83
+Matrix HAS A SRS "8,14" ITZ 14
+Matrix HAS A SRS "8,15" ITZ 88
+Matrix HAS A SRS "8,16" ITZ 34
+Matrix HAS A SRS "8,17" ITZ 89
+Matrix HAS A SRS "8,18" ITZ 63
+Matrix HAS A SRS "8,19" ITZ 72
+Matrix HAS A SRS "9,0" ITZ 21
+Matrix HAS A SRS "9,1" ITZ 36
+Matrix HAS A SRS "9,2" ITZ 23
+Matrix HAS A SRS "9,3" ITZ 9
+Matrix HAS A SRS "9,4" ITZ 75
+Matrix HAS A SRS "9,5" ITZ 0
+Matrix HAS A SRS "9,6" ITZ 76
+Matrix HAS A SRS "9,7" ITZ 44
+Matrix HAS A SRS "9,8" ITZ 20
+Matrix HAS A SRS "9,9" ITZ 45
+Matrix HAS A SRS "9,10" ITZ 35
+Matrix HAS A SRS "9,11" ITZ 14
+Matrix HAS A SRS "9,12" ITZ 0
+Matrix HAS A SRS "9,13" ITZ 61
+Matrix HAS A SRS "9,14" ITZ 33
+Matrix HAS A SRS "9,15" ITZ 97
+Matrix HAS A SRS "9,16" ITZ 34
+Matrix HAS A SRS "9,17" ITZ 31
+Matrix HAS A SRS "9,18" ITZ 33
+Matrix HAS A SRS "9,19" ITZ 95
+Matrix HAS A SRS "10,0" ITZ 78
+Matrix HAS A SRS "10,1" ITZ 17
+Matrix HAS A SRS "10,2" ITZ 53
+Matrix HAS A SRS "10,3" ITZ 28
+Matrix HAS A SRS "10,4" ITZ 22
+Matrix HAS A SRS "10,5" ITZ 75
+Matrix HAS A SRS "10,6" ITZ 31
+Matrix HAS A SRS "10,7" ITZ 67
+Matrix HAS A SRS "10,8" ITZ 15
+Matrix HAS A SRS "10,9" ITZ 94
+Matrix HAS A SRS "10,10" ITZ 3
+Matrix HAS A SRS "10,11" ITZ 80
+Matrix HAS A SRS "10,12" ITZ 4
+Matrix HAS A SRS "10,13" ITZ 62
+Matrix HAS A SRS "10,14" ITZ 16
+Matrix HAS A SRS "10,15" ITZ 14
+Matrix HAS A SRS "10,16" ITZ 9
+Matrix HAS A SRS "10,17" ITZ 53
+Matrix HAS A SRS "10,18" ITZ 56
+Matrix HAS A SRS "10,19" ITZ 92
+Matrix HAS A SRS "11,0" ITZ 16
+Matrix HAS A SRS "11,1" ITZ 39
+Matrix HAS A SRS "11,2" ITZ 5
+Matrix HAS A SRS "11,3" ITZ 42
+Matrix HAS A SRS "11,4" ITZ 96
+Matrix HAS A SRS "11,5" ITZ 35
+Matrix HAS A SRS "11,6" ITZ 31
+Matrix HAS A SRS "11,7" ITZ 47
+Matrix HAS A SRS "11,8" ITZ 55
+Matrix HAS A SRS "11,9" ITZ 58
+Matrix HAS A SRS "11,10" ITZ 88
+Matrix HAS A SRS "11,11" ITZ 24
+Matrix HAS A SRS "11,12" ITZ 0
+Matrix HAS A SRS "11,13" ITZ 17
+Matrix HAS A SRS "11,14" ITZ 54
+Matrix HAS A SRS "11,15" ITZ 24
+Matrix HAS A SRS "11,16" ITZ 36
+Matrix HAS A SRS "11,17" ITZ 29
+Matrix HAS A SRS "11,18" ITZ 85
+Matrix HAS A SRS "11,19" ITZ 57
+Matrix HAS A SRS "12,0" ITZ 86
+Matrix HAS A SRS "12,1" ITZ 56
+Matrix HAS A SRS "12,2" ITZ 0
+Matrix HAS A SRS "12,3" ITZ 48
+Matrix HAS A SRS "12,4" ITZ 35
+Matrix HAS A SRS "12,5" ITZ 71
+Matrix HAS A SRS "12,6" ITZ 89
+Matrix HAS A SRS "12,7" ITZ 7
+Matrix HAS A SRS "12,8" ITZ 5
+Matrix HAS A SRS "12,9" ITZ 44
+Matrix HAS A SRS "12,10" ITZ 44
+Matrix HAS A SRS "12,11" ITZ 37
+Matrix HAS A SRS "12,12" ITZ 44
+Matrix HAS A SRS "12,13" ITZ 60
+Matrix HAS A SRS "12,14" ITZ 21
+Matrix HAS A SRS "12,15" ITZ 58
+Matrix HAS A SRS "12,16" ITZ 51
+Matrix HAS A SRS "12,17" ITZ 54
+Matrix HAS A SRS "12,18" ITZ 17
+Matrix HAS A SRS "12,19" ITZ 58
+Matrix HAS A SRS "13,0" ITZ 19
+Matrix HAS A SRS "13,1" ITZ 80
+Matrix HAS A SRS "13,2" ITZ 81
+Matrix HAS A SRS "13,3" ITZ 68
+Matrix HAS A SRS "13,4" ITZ 5
+Matrix HAS A SRS "13,5" ITZ 94
+Matrix HAS A SRS "13,6" ITZ 47
+Matrix HAS A SRS "13,7" ITZ 69
+Matrix HAS A SRS "13,8" ITZ 28
+Matrix HAS A SRS "13,9" ITZ 73
+Matrix HAS A SRS "13,10" ITZ 92
+Matrix HAS A SRS "13,11" ITZ 13
+Matrix HAS A SRS "13,12" ITZ 86
+Matrix HAS A SRS "13,13" ITZ 52
+Matrix HAS A SRS "13,14" ITZ 17
+Matrix HAS A SRS "13,15" ITZ 77
+Matrix HAS A SRS "13,16" ITZ 4
+Matrix HAS A SRS "13,17" ITZ 89
+Matrix HAS A SRS "13,18" ITZ 55
+Matrix HAS A SRS "13,19" ITZ 40
+Matrix HAS A SRS "14,0" ITZ 4
+Matrix HAS A SRS "14,1" ITZ 52
+Matrix HAS A SRS "14,2" ITZ 8
+Matrix HAS A SRS "14,3" ITZ 83
+Matrix HAS A SRS "14,4" ITZ 97
+Matrix HAS A SRS "14,5" ITZ 35
+Matrix HAS A SRS "14,6" ITZ 99
+Matrix HAS A SRS "14,7" ITZ 16
+Matrix HAS A SRS "14,8" ITZ 7
+Matrix HAS A SRS "14,9" ITZ 97
+Matrix HAS A SRS "14,10" ITZ 57
+Matrix HAS A SRS "14,11" ITZ 32
+Matrix HAS A SRS "14,12" ITZ 16
+Matrix HAS A SRS "14,13" ITZ 26
+Matrix HAS A SRS "14,14" ITZ 26
+Matrix HAS A SRS "14,15" ITZ 79
+Matrix HAS A SRS "14,16" ITZ 33
+Matrix HAS A SRS "14,17" ITZ 27
+Matrix HAS A SRS "14,18" ITZ 98
+Matrix HAS A SRS "14,19" ITZ 66
+Matrix HAS A SRS "15,0" ITZ 88
+Matrix HAS A SRS "15,1" ITZ 36
+Matrix HAS A SRS "15,2" ITZ 68
+Matrix HAS A SRS "15,3" ITZ 87
+Matrix HAS A SRS "15,4" ITZ 57
+Matrix HAS A SRS "15,5" ITZ 62
+Matrix HAS A SRS "15,6" ITZ 20
+Matrix HAS A SRS "15,7" ITZ 72
+Matrix HAS A SRS "15,8" ITZ 3
+Matrix HAS A SRS "15,9" ITZ 46
+Matrix HAS A SRS "15,10" ITZ 33
+Matrix HAS A SRS "15,11" ITZ 67
+Matrix HAS A SRS "15,12" ITZ 46
+Matrix HAS A SRS "15,13" ITZ 55
+Matrix HAS A SRS "15,14" ITZ 12
+Matrix HAS A SRS "15,15" ITZ 32
+Matrix HAS A SRS "15,16" ITZ 63
+Matrix HAS A SRS "15,17" ITZ 93
+Matrix HAS A SRS "15,18" ITZ 53
+Matrix HAS A SRS "15,19" ITZ 69
+Matrix HAS A SRS "16,0" ITZ 4
+Matrix HAS A SRS "16,1" ITZ 42
+Matrix HAS A SRS "16,2" ITZ 16
+Matrix HAS A SRS "16,3" ITZ 73
+Matrix HAS A SRS "16,4" ITZ 38
+Matrix HAS A SRS "16,5" ITZ 25
+Matrix HAS A SRS "16,6" ITZ 39
+Matrix HAS A SRS "16,7" ITZ 11
+Matrix HAS A SRS "16,8" ITZ 24
+Matrix HAS A SRS "16,9" ITZ 94
+Matrix HAS A SRS "16,10" ITZ 72
+Matrix HAS A SRS "16,11" ITZ 18
+Matrix HAS A SRS "16,12" ITZ 8
+Matrix HAS A SRS "16,13" ITZ 46
+Matrix HAS A SRS "16,14" ITZ 29
+Matrix HAS A SRS "16,15" ITZ 32
+Matrix HAS A SRS "16,16" ITZ 40
+Matrix HAS A SRS "16,17" ITZ 62
+Matrix HAS A SRS "16,18" ITZ 76
+Matrix HAS A SRS "16,19" ITZ 36
+Matrix HAS A SRS "17,0" ITZ 20
+Matrix HAS A SRS "17,1" ITZ 69
+Matrix HAS A SRS "17,2" ITZ 36
+Matrix HAS A SRS "17,3" ITZ 41
+Matrix HAS A SRS "17,4" ITZ 72
+Matrix HAS A SRS "17,5" ITZ 30
+Matrix HAS A SRS "17,6" ITZ 23
+Matrix HAS A SRS "17,7" ITZ 88
+Matrix HAS A SRS "17,8" ITZ 34
+Matrix HAS A SRS "17,9" ITZ 62
+Matrix HAS A SRS "17,10" ITZ 99
+Matrix HAS A SRS "17,11" ITZ 69
+Matrix HAS A SRS "17,12" ITZ 82
+Matrix HAS A SRS "17,13" ITZ 67
+Matrix HAS A SRS "17,14" ITZ 59
+Matrix HAS A SRS "17,15" ITZ 85
+Matrix HAS A SRS "17,16" ITZ 74
+Matrix HAS A SRS "17,17" ITZ 4
+Matrix HAS A SRS "17,18" ITZ 36
+Matrix HAS A SRS "17,19" ITZ 16
+Matrix HAS A SRS "18,0" ITZ 20
+Matrix HAS A SRS "18,1" ITZ 73
+Matrix HAS A SRS "18,2" ITZ 35
+Matrix HAS A SRS "18,3" ITZ 29
+Matrix HAS A SRS "18,4" ITZ 78
+Matrix HAS A SRS "18,5" ITZ 31
+Matrix HAS A SRS "18,6" ITZ 90
+Matrix HAS A SRS "18,7" ITZ 1
+Matrix HAS A SRS "18,8" ITZ 74
+Matrix HAS A SRS "18,9" ITZ 31
+Matrix HAS A SRS "18,10" ITZ 49
+Matrix HAS A SRS "18,11" ITZ 71
+Matrix HAS A SRS "18,12" ITZ 48
+Matrix HAS A SRS "18,13" ITZ 86
+Matrix HAS A SRS "18,14" ITZ 81
+Matrix HAS A SRS "18,15" ITZ 16
+Matrix HAS A SRS "18,16" ITZ 23
+Matrix HAS A SRS "18,17" ITZ 57
+Matrix HAS A SRS "18,18" ITZ 5
+Matrix HAS A SRS "18,19" ITZ 54
+Matrix HAS A SRS "19,0" ITZ 1
+Matrix HAS A SRS "19,1" ITZ 70
+Matrix HAS A SRS "19,2" ITZ 54
+Matrix HAS A SRS "19,3" ITZ 71
+Matrix HAS A SRS "19,4" ITZ 83
+Matrix HAS A SRS "19,5" ITZ 51
+Matrix HAS A SRS "19,6" ITZ 54
+Matrix HAS A SRS "19,7" ITZ 69
+Matrix HAS A SRS "19,8" ITZ 16
+Matrix HAS A SRS "19,9" ITZ 92
+Matrix HAS A SRS "19,10" ITZ 33
+Matrix HAS A SRS "19,11" ITZ 48
+Matrix HAS A SRS "19,12" ITZ 61
+Matrix HAS A SRS "19,13" ITZ 43
+Matrix HAS A SRS "19,14" ITZ 52
+Matrix HAS A SRS "19,15" ITZ 1
+Matrix HAS A SRS "19,16" ITZ 89
+Matrix HAS A SRS "19,17" ITZ 19
+Matrix HAS A SRS "19,18" ITZ 67
+Matrix HAS A SRS "19,19" ITZ 48
+
+I HAS A DirDI ITZ A BUKKIT
+I HAS A DirDJ ITZ A BUKKIT
+
+BTW Up
+DirDI HAS A SRS 0 ITZ -1
+DirDJ HAS A SRS 0 ITZ 0 
+BTW Down
+DirDI HAS A SRS 1 ITZ 1
+DirDJ HAS A SRS 1 ITZ 0 
+BTW Left
+DirDI HAS A SRS 2 ITZ 0
+DirDJ HAS A SRS 2 ITZ -1 
+BTW Right
+DirDI HAS A SRS 3 ITZ 0
+DirDJ HAS A SRS 3 ITZ 1 
+BTW Up/Left
+DirDI HAS A SRS 4 ITZ -1
+DirDJ HAS A SRS 4 ITZ -1 
+BTW Up/Right
+DirDI HAS A SRS 5 ITZ -1
+DirDJ HAS A SRS 5 ITZ 1 
+BTW Down/Right
+DirDI HAS A SRS 6 ITZ 1
+DirDJ HAS A SRS 6 ITZ 1 
+BTW Down/Left
+DirDI HAS A SRS 7 ITZ 1
+DirDJ HAS A SRS 7 ITZ -1 
+
+I HAS A Key
+I HAS A Elem
+I HAS A MaxProduct ITZ 0
+IM IN YR Outer UPPIN YR i WILE DIFFRINT i AN 20
+    IM IN YR Inner UPPIN YR j WILE DIFFRINT j AN 20
+        IM IN YR Directions UPPIN YR d WILE DIFFRINT d AN 8
+            I HAS A Product ITZ 1
+            I HAS A di ITZ DirDI'Z SRS d
+            I HAS A dj ITZ DirDJ'Z SRS d
+            IM IN YR Line UPPIN YR l WILE DIFFRINT l AN 4
+                I HAS A ni ITZ SUM OF i AN PRODUKT OF l AN di
+                I HAS A nj ITZ SUM OF j AN PRODUKT OF l AN dj
+                DIFFRINT ni AN BIGGR OF ni AN 0, O RLY?
+                YA RLY
+                    GTFO
+                OIC
+                DIFFRINT nj AN BIGGR OF nj AN 0, O RLY?
+                YA RLY
+                    GTFO
+                OIC
+                BOTH SAEM 20 AN SMALLR OF ni AN 20, O RLY?
+                YA RLY
+                    GTFO
+                OIC
+                BOTH SAEM 20 AN SMALLR OF nj AN 20, O RLY?
+                YA RLY
+                    GTFO
+                OIC
+                Key R ":{ni},:{nj}"
+                Elem R Matrix'Z SRS Key
+                Product R PRODUKT OF Product AN Elem
+            IM OUTTA YR Line
+            BOTH SAEM Product AN BIGGR OF Product AN MaxProduct, O RLY?
+            YA RLY
+                MaxProduct R Product
+            OIC
+        IM OUTTA YR Directions
+    IM OUTTA YR Inner
+IM OUTTA YR Outer
+VISIBLE MaxProduct
+KTHXBYE
