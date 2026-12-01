@@ -131,9 +131,9 @@ HOW IZ I Add YR BigNum1 AN YR BigNum2
     IM IN YR AddLoop UPPIN YR Place WILE DIFFRINT Place AN Len1
         I HAS A Index ITZ DIFFERENCE OF DIFFERENCE OF Len1 AN 1 AN Place
         I HAS A Digit1 ITZ I IZ STRING'Z AT YR BigNum1 AN YR Index MKAY
-        MAEK Digit1 A NUMBR
+        Digit1 R MAEK Digit1 A NUMBR
         I HAS A Digit2 ITZ I IZ STRING'Z AT YR BigNum2 AN YR Index MKAY
-        MAEK Digit2 A NUMBR
+        Digit2 R MAEK Digit2 A NUMBR
         I HAS A Total ITZ SUM OF Digit1 AN SUM OF Digit2 AN Carry
         BOTH SAEM SMALLR OF Total AN 10 AN 10, O RLY?
         YA RLY
@@ -142,13 +142,13 @@ HOW IZ I Add YR BigNum1 AN YR BigNum2
         NO WAI
             Carry R 0
         OIC
-        MAEK Total A YARN
+        Total R MAEK Total A YARN
         Result R SMOOSH Total AN Result MKAY
     IM OUTTA YR AddLoop
 
     DIFFRINT Carry AN 0, O RLY?
     YA RLY
-        MAEK Carry A YARN
+        Carry R MAEK Carry A YARN
         Result R SMOOSH Carry AN Result MKAY
     OIC
 

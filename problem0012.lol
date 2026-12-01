@@ -34,7 +34,7 @@ I HAS A FactorsGoal ITZ 500
 IM IN YR Outer UPPIN YR n WILE NOT Found
     Triangle R SUM OF Triangle AN n
     I HAS A Max ITZ I IZ Sqrt YR Triangle MKAY
-    MAEK Max A NUMBR
+    Max R MAEK Max A NUMBR
     I HAS A Factors ITZ 0
     IM IN YR Inner UPPIN YR k WILE DIFFRINT k AN Max
         DIFFRINT k AN 0, O RLY?
